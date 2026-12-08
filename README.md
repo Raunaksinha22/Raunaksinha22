@@ -1,6 +1,6 @@
 # Raunak Sinha
 
-Computer Science graduate (B.Tech, NIIT University, 2026) with experience in customer success, business analytics, and DevSecOps. Currently interning at LG Electronics India.
+Computer Science graduate (B.Tech, NIIT University) with experience in customer success, business analytics, and DevSecOps. Currently interning at LG Electronics India.
 
 ## Currently
 
