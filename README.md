@@ -12,8 +12,8 @@ Computer Science graduate (B.Tech, NIIT University, 2026) with experience in cus
 ## Major Projects
 
 - [Mini Forex Order Desk]([https://github.com/raunaksinha/Mini-Forex-Order-Desk-Full-Stack): Full-stack forex order desk with live INR price estimates, server-side order validation, idempotent submissions, and Swagger documentation. React and Express.
-- [Cyber Threat Intelligence Aggregator]([https://github.com/raunaksinha/Cyber-Threat-Intelligence]): Aggregates data from AlienVault OTX, VirusTotal, and Abuse.ch with dashboards for trends, classification, and severity tracking.
-- [IntrusAI]([https://github.com/raunaksinha/IntrusAI]): AI-powered intrusion detection system.
+- [Cyber Threat Intelligence Aggregator]([https://github.com/raunaksinha/Cyber-Threat-Intelligence): Aggregates data from AlienVault OTX, VirusTotal, and Abuse.ch with dashboards for trends, classification, and severity tracking.
+- [IntrusAI]([https://github.com/raunaksinha/IntrusAI): AI-powered intrusion detection system.
 - **MDAISY**: Hybrid DoS defense for software-defined networks, combining a Modified Adaptive Threshold Algorithm with DAISY mitigation. Validated with Mininet attack simulations on the RYU controller.
 
 ## Skills
