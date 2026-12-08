@@ -9,7 +9,7 @@ Computer Science graduate (B.Tech, NIIT University, 2026) with experience in cus
 - Supporting web application vulnerability assessments
 - Helping containerize and deploy a microservices-based sales forecasting application using Docker, GitHub Actions, and Trivy
 
-## Projects
+## Major Projects
 
 - [Mini Forex Order Desk](https://github.com/raunaksinha/Mini-Forex-Order-Desk-Full-Stack): Full-stack forex order desk with live INR price estimates, server-side order validation, idempotent submissions, and Swagger documentation. React and Express.
 - [Cyber Threat Intelligence Aggregator](https://github.com/raunaksinha/Cyber-Threat-Intelligence): Aggregates data from AlienVault OTX, VirusTotal, and Abuse.ch with dashboards for trends, classification, and severity tracking.
